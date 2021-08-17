@@ -96,6 +96,7 @@ Institution or researcher IDs can be found in Project Detail response JSON in No
 /projects/institutions/<INSTITUTION_ID>
 ```
 <br>
+
 ```
 /projects/researchers/<RESEARCHER_ID>
 ```
