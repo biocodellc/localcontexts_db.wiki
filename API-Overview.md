@@ -92,12 +92,19 @@ The response includes default text for each Notice and Label, as well as who pla
 
 ### Projects by Researcher or Institution ID
 Institution or researcher IDs can be found in Project Detail response JSON in Notice information (`placed_by_researcher`, `placed_by_institution`) or by going to your institution or researcher dashboard and looking at the URL. The url will have a number at the end, this is the institution ID that will be used for this call: <br>
-`/projects/institutions/<INSTITUTION_ID>`<br>
-`/projects/researchers/<RESEARCHER_ID>`
+```
+/projects/institutions/<INSTITUTION_ID>
+```
+<br>
+```
+/projects/researchers/<RESEARCHER_ID>
+```
 
 ### Projects by Username
 Projects can also be fetched by username. This will fetch a list of public or discoverable projects by a particular LC Hub user's username.
-`/projects/users/<USERNAME>`
+```
+/projects/users/<USERNAME>
+```
 
 ### Projects by Community
 Projects can not be fetched by Community at this time.
