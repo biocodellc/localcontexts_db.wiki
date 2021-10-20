@@ -1,9 +1,9 @@
 ## Local Contexts Hub API
 The Local Contexts Hub (LC Hub) API's purpose is to fetch Labels and Notices associated with a particular Local Contexts Hub Project via a GET request. <br>
 
-The API url is currently:<br>
+The API base url is currently:<br>
 ```
-https://anth-ja77-local-contexts-8985.uc.r.appspot.com/api/v1
+https://localcontextshub.org/api/v1
 ``` 
 <br>
 
@@ -39,7 +39,7 @@ Sample response that returns all available projects:
 When you create a project in the LC Hub, it will automatically be assigned a `unique_id` that will look something like `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
 
 ```
-/projects/<PROJECT_UNIQUE_ID> 
+/projects/<PROJECT_UNIQUE_ID>/
 ```
 
 Sample response that returns a TK Notice, a TK and a BC Label:
