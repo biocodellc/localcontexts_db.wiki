@@ -3,7 +3,7 @@ The Local Contexts Hub (LC Hub) API's purpose is to fetch Labels and Notices ass
 
 The API base url is currently:<br>
 ```
-https://localcontextshub.org/api/v1
+https://localcontextshub.org/api/v1/
 ``` 
 <br>
 
@@ -15,7 +15,7 @@ To get a list of all public and discoverable projects: <br>
 ```
  <br>
 
-Sample response that returns all available projects:
+Example response that returns all available projects:
 ```json
 
 [
@@ -36,39 +36,53 @@ Sample response that returns all available projects:
 ```
 
 ### Project Detail (Notices and Labels)
-When you create a project in the LC Hub, it will automatically be assigned a `unique_id` that will look something like `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
+When you create a project in the LC Hub, it will automatically be assigned a `unique_id` (UUID) that will look something like `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
 
 ```
 /projects/<PROJECT_UNIQUE_ID>/
 ```
 
-Sample response that returns a TK Notice, a TK and a BC Label:
+A Project with a TK Notice will look like this: <br>
+
+```json
+{
+    "unique_id": "acef9b22-5a8d-4536-a624-fe3f68d140d4",
+    "title": "Example Project from an Institution",
+    "notice": [
+        {
+            "notice_type": "traditional_knowledge",
+            "bc_img_url": null,
+            "bc_default_text": null,
+            "tk_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
+            "tk_default_text": "The TK (Traditional Knowledge) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
+            "placed_by_researcher": null,
+            "placed_by_institution": {
+                "id": 1,
+                "institution_name": "Example Institution"
+            },
+            "created": "2021-10-15T21:59:09.563499Z",
+            "updated": "2021-10-15T21:59:09.566868Z"
+        }
+    ]
+}
+
+```
+
+Once Labels have been applied they replace the Notice so the response will look like this:<br>
+This is an example response that returns a TK and a BC Label:<br>
+
 
 ```json
 
 {
     "unique_id": "e4c0de12-973a-4957-865b-d1f624983637",
     "title": "Sample Project Two",
-    "bcnotice": [],
-    "tknotice": [
-        {
-            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
-            "default_text": "The TK Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
-            "placed_by_researcher": null,
-            "placed_by_institution": {
-                "id": 1,
-                "institution_name": "Sample Institution"
-            },
-            "created": "2021-08-10T11:37:45.533711Z",
-            "updated": "2021-08-13T13:21:42.051006Z"
-        }
-    ],
     "bclabels": [
         {
             "name": "BC Open to Commercialization (BC C)",
             "label_type": "commercialization",
             "default_text": "This Label is being used to indicate that [community name or authorizing party] is open to commercialization opportunities that might derive from any information, collections, data and DSI to which this Label is connected. As a primary party in any partnership and collaboration opportunities that emerge from the use of these resources, we retain an express interest in any future negotiations.",
-            "img_url": null,
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/bclabels/bc-open-to-commercialization.png",
             "community": "Sample Community",
             "created": "2021-07-08T19:54:22.262903Z",
             "updated": "2021-07-08T20:44:10.229491Z"
@@ -79,7 +93,7 @@ Sample response that returns a TK Notice, a TK and a BC Label:
             "name": "TK Attribution (TK A)",
             "label_type": "attribution",
             "default_text": "This label is being used to correct historical mistakes or exclusions pertaining to this material. This is especially in relation to the names of the people involved in performing or making this work and/or correctly naming the community from which it originally derives. As a user you are being asked to also apply the correct attribution in any future use of this work.",
-            "img_url": null,
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/tklabels/tk-attribution.png",
             "community": "Sample Tribe",
             "created": "2021-07-07T18:42:44.789165Z",
             "updated": "2021-07-08T20:44:59.150527Z"
@@ -88,7 +102,8 @@ Sample response that returns a TK Notice, a TK and a BC Label:
 }
 
 ```
-The response includes default text for each Notice and Label, as well as who placed the Notice (`placed_by_researcher`, `placed_by_institution`) and who created the Label (`community`)
+<br>
+The response includes default text for each Notice and Label, an image URL, as well as who placed the Notice (`placed_by_researcher`, `placed_by_institution`) and who created the Label (`community`)
 
 ### Projects by Researcher or Institution ID
 Institution or researcher IDs can be found in Project Detail response JSON in Notice information (`placed_by_researcher`, `placed_by_institution`) or by going to your institution or researcher dashboard and looking at the URL. The url will have a number at the end, this is the institution ID that will be used for this call: <br>
