@@ -68,7 +68,7 @@ A Project with a TK Notice will look like this: <br>
 
 ```
 
-Once Labels have been applied they replace the Notice so the response will look like this:<br>
+Once Labels have been applied they replace the Notice so the response will look like this.<br>
 This is an example response that returns a TK and a BC Label:<br>
 
 
