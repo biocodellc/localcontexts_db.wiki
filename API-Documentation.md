@@ -124,3 +124,21 @@ Projects can also be fetched by username. This will fetch a list of public or di
 
 ### Projects by Community
 Projects can not be fetched by Community at this time.
+
+## Examples For Testing
+Real sample projects from the hub that have been set up for testing
+
+Project with one TK Notice
+```
+https://localcontextshub.org/api/v1/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
+```
+
+Project with two Notices
+```
+https://localcontextshub.org/api/v1/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
+```
+
+Project with three Labels
+```
+https://localcontextshub.org/api/v1/projects/259854f7-b261-4c8c-8556-4b153deebc18/
+```
