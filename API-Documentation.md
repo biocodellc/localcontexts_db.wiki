@@ -138,15 +138,15 @@ Real sample projects from the hub that have been set up for testing
 
 Project with one TK Notice
 ```
-{BASE URL}/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
+https://localcontextshub.org/api/v1/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
 ```
 
 Project with two Notices
 ```
-{BASE URL}/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
+https://localcontextshub.org/api/v1/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
 ```
 
 Project with three Labels
 ```
-{BASE URL}/projects/259854f7-b261-4c8c-8556-4b153deebc18/
+https://localcontextshub.org/api/v1/projects/259854f7-b261-4c8c-8556-4b153deebc18/
 ```
