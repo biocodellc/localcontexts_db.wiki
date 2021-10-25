@@ -1,6 +1,7 @@
 ## Local Contexts Hub API
 The Local Contexts Hub (LC Hub) API's purpose is to fetch Labels and Notices associated with a particular Local Contexts Hub Project via a GET request. <br>
 
+### Base URLs
 API base url for the official Local Contexts Hub:<br>
 
 ```
@@ -137,15 +138,15 @@ Real sample projects from the hub that have been set up for testing
 
 Project with one TK Notice
 ```
-https://localcontextshub.org/api/v1/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
+{BASE URL}/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
 ```
 
 Project with two Notices
 ```
-https://localcontextshub.org/api/v1/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
+{BASE URL}/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
 ```
 
 Project with three Labels
 ```
-https://localcontextshub.org/api/v1/projects/259854f7-b261-4c8c-8556-4b153deebc18/
+{BASE URL}/projects/259854f7-b261-4c8c-8556-4b153deebc18/
 ```
