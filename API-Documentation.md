@@ -134,19 +134,19 @@ Projects can also be fetched by username. This will fetch a list of public or di
 Projects can not be fetched by Community at this time.
 
 ## Examples For Testing
-Real sample projects from the hub that have been set up for testing
+Real sample projects from the sandbox hub that have been set up for testing
 
 Project with one TK Notice
 ```
-https://localcontextshub.org/api/v1/projects/92d3ca99-d158-4247-adbe-7f3559a168e6/
+https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/projects/2a3a0d6e-70a2-40fd-a128-d2cf8811f9eb/
 ```
 
 Project with two Notices
 ```
-https://localcontextshub.org/api/v1/projects/7894f2fd-bbcb-423c-afff-ea67b4e1e4f7/
+https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/projects/71d0464e-0dec-4ba1-a552-e32a8de28acc/
 ```
 
 Project with three Labels
 ```
-https://localcontextshub.org/api/v1/projects/259854f7-b261-4c8c-8556-4b153deebc18/
+https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/projects/6bc77d6b-dcd1-4367-8ed7-8c1b5c028ade/
 ```
