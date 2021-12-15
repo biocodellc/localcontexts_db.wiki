@@ -76,6 +76,72 @@ A Project with a TK Notice will look like this: <br>
 
 ```
 
+A Project can also have an Institution Notice which would look like this:
+```json
+
+{
+    "unique_id": "d03cce00-9e36-4ad1-98bc-1abaf1e0e983",
+    "title": "Example Project by an Institution",
+    "institution_notice": [
+        {
+            "notice_type": "attribution_incomplete",
+            "institution": {
+                "id": 17,
+                "institution_name": "Example Institution"
+            },
+            "open_to_collaborate_img_url": null,
+            "open_to_collaborate_default_text": null,
+            "attribution_incomplete_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
+            "attribution_incomplete_default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
+            "created": "2021-12-08T22:41:59.582505Z",
+            "updated": "2021-12-08T22:41:59.587288Z"
+        }
+    ]
+}
+
+```
+
+**A project can have both a `notice` and `institution_notice`**
+
+Example:
+```json
+{
+    "unique_id": "d03cce00-9e36-4ad1-98bc-1abaf1e0e983",
+    "title": "Example Project with a Notice and Institution Notice",
+    "notice": [
+        {
+            "notice_type": "biocultural",
+            "bc_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/bc-notice.png",
+            "bc_default_text": "The BC (Biocultural) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material or data. The BC Notice recognizes the rights of Indigenous peoples to permission the use of information, collections, data and digital sequence information (DSI) generated from the biodiversity or genetic resources associated with traditional lands, waters, and territories. The BC Notice may indicate that BC Labels are in development and their implementation is being negotiated.",
+            "tk_img_url": null,
+            "tk_default_text": null,
+            "placed_by_researcher": null,
+            "placed_by_institution": {
+                "id": 17,
+                "institution_name": "Example Institution"
+            },
+            "created": "2021-12-08T22:41:59.571083Z",
+            "updated": "2021-12-08T22:41:59.576622Z"
+        }
+    ],
+    "institution_notice": [
+        {
+            "notice_type": "attribution_incomplete",
+            "institution": {
+                "id": 17,
+                "institution_name": "Example Institution"
+            },
+            "open_to_collaborate_img_url": null,
+            "open_to_collaborate_default_text": null,
+            "attribution_incomplete_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
+            "attribution_incomplete_default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
+            "created": "2021-12-08T22:41:59.582505Z",
+            "updated": "2021-12-08T22:41:59.587288Z"
+        }
+    ]
+}
+```
+
 Once Labels have been applied they replace the Notice so the response will look like this.<br>
 This is an example response that returns a TK and a BC Label:<br>
 
