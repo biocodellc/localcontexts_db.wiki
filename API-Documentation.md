@@ -192,6 +192,7 @@ Institution or researcher IDs can be found in Project Detail response JSON in No
 
 ### Projects by Username
 Projects can also be fetched by username. This will fetch a list of public or discoverable projects by a particular LC Hub user's username.
+**NOTE: Usernames are case sensitive!**
 ```
 /projects/users/<USERNAME>
 ```
