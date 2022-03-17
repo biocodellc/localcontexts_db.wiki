@@ -75,6 +75,10 @@ A Project with a TK Notice will look like this: <br>
 {
     "unique_id": "acef9b22-5a8d-4536-a624-fe3f68d140d4",
     "title": "Example Project from an Institution",
+    "providers_id": null,
+    "project_privacy": "Public",
+    "date_added": "2021-10-22T18:15:41.507481Z",
+    "date_modified": "2021-10-22T18:15:41.507513Z",
     "notice": [
         {
             "notice_type": "traditional_knowledge",
@@ -100,7 +104,11 @@ A Project can also have an Institution Notice which would look like this:
 
 {
     "unique_id": "d03cce00-9e36-4ad1-98bc-1abaf1e0e983",
-    "title": "Example Project by an Institution",
+    "title": "Example Project from an Institution",
+    "providers_id": null,
+    "project_privacy": "Public",
+    "date_added": "2021-10-22T18:15:41.507481Z",
+    "date_modified": "2021-10-22T18:15:41.507513Z",
     "institution_notice": [
         {
             "notice_type": "attribution_incomplete",
