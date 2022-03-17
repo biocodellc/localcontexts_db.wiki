@@ -16,32 +16,51 @@ https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/
 <br>
 
 ### List of Projects
-This call will return a project's title and unique_id, which will be used to fetch the detailed view of a project.<br>
+This call will return a project's title, providers_id, project_privacy, date_added and date_modified as well as the unique_id, which will be used to fetch the detailed view of a project.<br>
 To get a list of all public and discoverable projects: <br>
 ```
 /projects/
 ```
  <br>
 
-Example response that returns all available projects:
+Example dummy response that returns all available projects:
 ```json
 
 [
     {
-        "unique_id": "8594a290-1527-4894-bbbc-3ddbdd220628",
-        "title": "Sample Project One"
+        "unique_id": "3dbf5acc-e602-45a6-a45a-13c14efgbe8d",
+        "providers_id": tk-66fqj,
+        "title": "Sample Project One",
+        "project_privacy": "Public",
+        "date_added": "2022-01-05T18:18:17.078138Z",
+        "date_modified": "2022-01-05T18:18:17.078194Z"
     },
     {
-        "unique_id": "9ab2ec55-e073-41b3-8116-24a00dfdefd2",
-        "title": "Sample Project Two"
+        "unique_id": "6dbf5acc-e602-45a6-a45a-13c14efgbe8d",
+        "providers_id": null,
+        "title": "Sample Project Two",
+        "project_privacy": "Discoverable",
+        "date_added": "2022-01-05T18:18:17.078138Z",
+        "date_modified": "2022-01-05T18:18:17.078194Z"
     },
     {
-        "unique_id": "e4c0de12-978a-4957-865b-d1f624983637",
-        "title": "Sample Project Three"
+        "unique_id": "6dbf5acc-e602-45a6-a45a-13c14efgbe8d",
+        "providers_id": null,
+        "title": "Sample Project Three",
+        "project_privacy": "Public",
+        "date_added": "2022-01-05T18:18:17.078138Z",
+        "date_modified": "2022-01-05T18:18:17.078194Z"
     },
 ]
 
 ```
+
+### Project List Filtering
+Project list can be filtered by `unique_id`, `providers_id` or `title` with the following call:
+```
+/projects/?search=<UNIQUE_ID/PROVIDERS_ID/TITLE>
+```
+This will return all the relevant projects.
 
 ### Project Detail (Notices and Labels)
 When you create a project in the LC Hub, it will automatically be assigned a `unique_id` (UUID) that will look something like `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
