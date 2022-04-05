@@ -182,6 +182,8 @@ This is an example response that returns a TK and a BC Label:<br>
         {
             "name": "BC Open to Commercialization (BC C)",
             "label_type": "commercialization",
+            "language_tag": "en",
+            "language": "English",
             "default_text": "This Label is being used to indicate that [community name or authorizing party] is open to commercialization opportunities that might derive from any information, collections, data and DSI to which this Label is connected. As a primary party in any partnership and collaboration opportunities that emerge from the use of these resources, we retain an express interest in any future negotiations.",
             "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/bclabels/bc-open-to-commercialization.png",
             "community": "Sample Community",
@@ -193,6 +195,8 @@ This is an example response that returns a TK and a BC Label:<br>
         {
             "name": "TK Attribution (TK A)",
             "label_type": "attribution",
+            "language_tag": "en",
+            "language": "English",
             "default_text": "This label is being used to correct historical mistakes or exclusions pertaining to this material. This is especially in relation to the names of the people involved in performing or making this work and/or correctly naming the community from which it originally derives. As a user you are being asked to also apply the correct attribution in any future use of this work.",
             "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/tklabels/tk-attribution.png",
             "community": "Sample Tribe",
