@@ -62,8 +62,17 @@ Project list can be filtered by `unique_id`, `providers_id` or `title` with the 
 ```
 This will return all the relevant projects.
 
+### About Project IDs
+When you create a Project in the Local Contexts Hub, it will automatically be assigned a randomly generated 36 alphanumeric UUID  to the `unique_id` field in the following format: `8-4-4-4-12`, where each of the numbers represent the number of randomized alphanumerics (hyphens are constant) with all letters always being lowercase.
+Here are some examples of what this id would look like:<br>
+```
+2303177e-ff5c-11eb-9a03-0242ac130003
+acef9b22-5a8d-4536-a624-fe3f68d140d4
+d03cce00-9e36-4ad1-98bc-1abaf1e0e983
+```
+
 ### Project Detail (Notices and Labels)
-When you create a project in the LC Hub, it will automatically be assigned a randomly generated UUID `unique_id` that will be in the following format: `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
+Use the `unique_id` to see the project detail: <br>
 
 ```
 /projects/<PROJECT_UNIQUE_ID>/
