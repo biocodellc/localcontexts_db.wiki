@@ -63,7 +63,7 @@ Project list can be filtered by `unique_id`, `providers_id` or `title` with the 
 This will return all the relevant projects.
 
 ### Project Detail (Notices and Labels)
-When you create a project in the LC Hub, it will automatically be assigned a `unique_id` (UUID) that will look something like `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
+When you create a project in the LC Hub, it will automatically be assigned a randomly generated UUID `unique_id` that will be in the following format: `2303177e-ff5c-11eb-9a03-0242ac130003`, this is the id that will be used to make this call: <br>
 
 ```
 /projects/<PROJECT_UNIQUE_ID>/
