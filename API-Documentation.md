@@ -57,6 +57,7 @@ Example dummy response that returns all available projects:
 
 ### Project List Filtering
 Project list can be filtered by `unique_id`, `providers_id` or `title` with the following call:
+(`unique_id` and `providers_id` cannot be partial, must be exact.)
 ```
 /projects/?search=<UNIQUE_ID/PROVIDERS_ID/TITLE>
 ```
