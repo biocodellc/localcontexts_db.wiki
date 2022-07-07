@@ -1,4 +1,6 @@
-## Local Contexts Hub API
+# Local Contexts Hub API
+## An in-depth API Guide is in the works to be released soon
+
 The Local Contexts Hub (LC Hub) API's purpose is to fetch Labels and Notices associated with a particular Local Contexts Hub Project via a GET request. <br>
 
 ### Base URLs
