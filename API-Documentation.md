@@ -89,6 +89,16 @@ A Project with a TK Notice will look like this: <br>
     "project_privacy": "Public",
     "date_added": "2021-10-22T18:15:41.507481Z",
     "date_modified": "2021-10-22T18:15:41.507513Z",
+    "created": [
+        {
+            "institution": {
+                "id": 5,
+                "institution_name": "Sample Institution"
+            },
+            "researcher": null,
+            "community": null
+        }
+    ],
     "notice": [
         {
             "notice_type": "traditional_knowledge",
@@ -96,11 +106,6 @@ A Project with a TK Notice will look like this: <br>
             "bc_default_text": null,
             "tk_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
             "tk_default_text": "The TK (Traditional Knowledge) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
-            "placed_by_researcher": null,
-            "placed_by_institution": {
-                "id": 1,
-                "institution_name": "Example Institution"
-            },
             "created": "2021-10-15T21:59:09.563499Z",
             "updated": "2021-10-15T21:59:09.566868Z"
         }
@@ -122,10 +127,6 @@ A Project can also have an Institution Notice which would look like this:
     "institution_notice": [
         {
             "notice_type": "attribution_incomplete",
-            "institution": {
-                "id": 17,
-                "institution_name": "Example Institution"
-            },
             "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
             "default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
             "created": "2021-12-08T22:41:59.582505Z",
@@ -150,11 +151,6 @@ Example:
             "bc_default_text": "The BC (Biocultural) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material or data. The BC Notice recognizes the rights of Indigenous peoples to permission the use of information, collections, data and digital sequence information (DSI) generated from the biodiversity or genetic resources associated with traditional lands, waters, and territories. The BC Notice may indicate that BC Labels are in development and their implementation is being negotiated.",
             "tk_img_url": null,
             "tk_default_text": null,
-            "placed_by_researcher": null,
-            "placed_by_institution": {
-                "id": 17,
-                "institution_name": "Example Institution"
-            },
             "created": "2021-12-08T22:41:59.571083Z",
             "updated": "2021-12-08T22:41:59.576622Z"
         }
@@ -162,10 +158,6 @@ Example:
     "institution_notice": [
         {
             "notice_type": "attribution_incomplete",
-            "institution": {
-                "id": 17,
-                "institution_name": "Example Institution"
-            },
             "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
             "default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
             "created": "2021-12-08T22:41:59.582505Z",
