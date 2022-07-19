@@ -222,7 +222,7 @@ Institution or researcher IDs can be found in Project Detail response JSON in No
 /projects/researchers/<RESEARCHER_ID>
 ```
 
-### Projects by Username
+### Projects by User ID
 Projects can also be fetched by user ID. This will fetch a list of public or discoverable projects by a particular LC Hub user's id. 
 **User ID can be found in Profile --> Edit Profile**
 
