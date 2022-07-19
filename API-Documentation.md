@@ -104,69 +104,70 @@ A Project with a TK Notice will look like this: <br>
     "notice": [
         {
             "notice_type": "traditional_knowledge",
-            "bc_img_url": null,
-            "bc_default_text": null,
-            "tk_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
-            "tk_default_text": "The TK (Traditional Knowledge) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
-            "created": "2021-10-15T21:59:09.563499Z",
-            "updated": "2021-10-15T21:59:09.566868Z"
+            "name": "Traditional Knowledge (TK) Notice",
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
+            "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.svg",
+            "default_text": "The TK (Traditional Knowledge) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
+            "created": "2022-07-19T22:33:06.316937Z",
+            "updated": "2022-07-19T22:33:06.370628Z"
         }
     ]
 }
 
 ```
 
-A Project can also have an Institution Notice which would look like this:
+Example of Project with multiple Notices:
 ```json
 
 {
-    "unique_id": "d03cce00-9e36-4ad1-98bc-1abaf1e0e983",
-    "title": "Example Project from an Institution",
+    "unique_id": "79d40f45-73f6-48ab-9d3f-f5589431386c",
     "providers_id": null,
+    "project_page": "https://localcontextshub.org/projects/79d40f45-73f6-48ab-9d3f-f5589431386c",
+    "title": "Sample Project with Three Notices",
     "project_privacy": "Public",
-    "date_added": "2021-10-22T18:15:41.507481Z",
-    "date_modified": "2021-10-22T18:15:41.507513Z",
-    "institution_notice": [
+    "date_added": "2022-07-19T22:33:05.973140Z",
+    "date_modified": "2022-07-19T22:33:05.973166Z",
+    "created": [
         {
-            "notice_type": "attribution_incomplete",
-            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
-            "default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
-            "created": "2021-12-08T22:41:59.582505Z",
-            "updated": "2021-12-08T22:41:59.587288Z"
-        }
-    ]
-}
-
-```
-
-**A project can have both a `notice` and `institution_notice`**
-
-Example:
-```json
-{
-    "unique_id": "d03cce00-9e36-4ad1-98bc-1abaf1e0e983",
-    "title": "Example Project with a Notice and Institution Notice",
-    "notice": [
-        {
-            "notice_type": "biocultural",
-            "bc_img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/bc-notice.png",
-            "bc_default_text": "The BC (Biocultural) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material or data. The BC Notice recognizes the rights of Indigenous peoples to permission the use of information, collections, data and digital sequence information (DSI) generated from the biodiversity or genetic resources associated with traditional lands, waters, and territories. The BC Notice may indicate that BC Labels are in development and their implementation is being negotiated.",
-            "tk_img_url": null,
-            "tk_default_text": null,
-            "created": "2021-12-08T22:41:59.571083Z",
-            "updated": "2021-12-08T22:41:59.576622Z"
+            "institution": {
+                "id": 1,
+                "institution_name": "Sample Institution"
+            },
+            "researcher": null,
+            "community": null
         }
     ],
-    "institution_notice": [
+    "notice": [
         {
             "notice_type": "attribution_incomplete",
-            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-notice-attribution-incomplete.png",
+            "name": "Attribution Incomplete Notice",
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-attribution-incomplete.png",
+            "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-attribution-incomplete.svg",
             "default_text": "Collections and items in our institution have incomplete, inaccurate, and/or missing attribution. We are using this notice to clearly identify this material so that it can be updated, or corrected by communities of origin. Our institution is committed to collaboration and partnerships to address this problem of incorrect or missing attribution.",
-            "created": "2021-12-08T22:41:59.582505Z",
-            "updated": "2021-12-08T22:41:59.587288Z"
+            "created": "2022-07-19T22:33:06.522116Z",
+            "updated": "2022-07-19T22:33:06.571964Z"
+        },
+        {
+            "notice_type": "biocultural",
+            "name": "Biocultural (BC) Notice",
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/bc-notice.png",
+            "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/bc-notice.svg",
+            "default_text": "The BC (Biocultural) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material or data. The BC Notice recognizes the rights of Indigenous peoples to permission the use of information, collections, data and digital sequence information (DSI) generated from the biodiversity or genetic resources associated with traditional lands, waters, and territories. The BC Notice may indicate that BC Labels are in development and their implementation is being negotiated.",
+            "created": "2022-07-19T22:33:06.421373Z",
+            "updated": "2022-07-19T22:33:06.471864Z"
+        },
+        {
+            "notice_type": "traditional_knowledge",
+            "name": "Traditional Knowledge (TK) Notice",
+            "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.png",
+            "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/tk-notice.svg",
+            "default_text": "The TK (Traditional Knowledge) Notice is a visible notification that there are accompanying cultural rights and responsibilities that need further attention for any future sharing and use of this material. The TK Notice may indicate that TK Labels are in development and their implementation is being negotiated.",
+            "created": "2022-07-19T22:33:06.316937Z",
+            "updated": "2022-07-19T22:33:06.370628Z"
         }
-    ]
+    ],
 }
+
 ```
 
 Once Labels have been applied they replace the Notice so the response will look like this.<br>
@@ -208,7 +209,7 @@ This is an example response that returns a TK and a BC Label:<br>
 
 ```
 <br>
-The response includes default text for each Notice and Label, an image URL, as well as who placed the Notice (`placed_by_researcher`, `placed_by_institution`) and who created the Label (`community`)
+The response includes default text for each Notice and Label, an image URL, and who created the Label (`community`)
 
 ### Projects by Researcher or Institution ID
 Institution or researcher IDs can be found in Project Detail response JSON in Notice information (`placed_by_researcher`, `placed_by_institution`) or by going to your institution or researcher dashboard and looking at the URL. The url will have a number at the end, this is the institution ID that will be used for this call: <br>
@@ -222,10 +223,11 @@ Institution or researcher IDs can be found in Project Detail response JSON in No
 ```
 
 ### Projects by Username
-Projects can also be fetched by username. This will fetch a list of public or discoverable projects by a particular LC Hub user's username.
-**NOTE: Usernames are case sensitive!**
+Projects can also be fetched by user ID. This will fetch a list of public or discoverable projects by a particular LC Hub user's id. 
+**User ID can be found in Profile --> Edit Profile**
+
 ```
-/projects/users/<USERNAME>
+/projects/users/USER_ID
 ```
 
 ### Projects by Community
