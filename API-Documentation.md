@@ -88,6 +88,7 @@ A Project with a TK Notice will look like this: <br>
     "unique_id": "acef9b22-5a8d-4536-a624-fe3f68d140d4",
     "title": "Example Project from an Institution",
     "providers_id": null,
+    "project_page": "https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/projects/acef9b22-5a8d-4536-a624-fe3f68d140d4",
     "project_privacy": "Public",
     "date_added": "2021-10-22T18:15:41.507481Z",
     "date_modified": "2021-10-22T18:15:41.507513Z",
