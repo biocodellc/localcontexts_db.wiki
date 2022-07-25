@@ -251,3 +251,23 @@ Project with three Labels
 ```
 https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/projects/6bc77d6b-dcd1-4367-8ed7-8c1b5c028ade/
 ```
+
+## Open to Collaborate Notice 
+The Open to Collaborate Notice can be applied generally by anyone. [Learn more about the OTC Notice.](https://localcontexts.org/notice/open-to-collaborate/)
+
+Endpoint:
+```/notices/open_to_collaborate```
+
+Response:
+```json
+
+{
+    "notice_type": "open_to_collaborate",
+    "name": "Open to Collaborate Notice",
+    "default_text": "Our institution is committed to the development of new modes of collaboration, engagement, and partnership with Indigenous peoples for the care and stewardship of past and future heritage collections.",
+    "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-open-to-collaborate.png",
+    "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-open-to-collaborate.svg",
+    "usage_guide_ci_notices": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/guides/LC-Institution-Notices-Usage-Guide_2021-11-16.pdf"
+}
+
+```
