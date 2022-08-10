@@ -182,6 +182,7 @@ This is an example response that returns a TK and a BC Label:<br>
     "title": "Sample Project Two",
     "bclabels": [
         {
+            "unique_id": "g4c0de12-973b-4957-855b-d1f624983737",
             "name": "BC Open to Commercialization (BC C)",
             "label_type": "commercialization",
             "language_tag": "en",
@@ -195,6 +196,7 @@ This is an example response that returns a TK and a BC Label:<br>
     ],
     "tklabels": [
         {
+            "unique_id": "f4c0de12-573a-4957-865b-d1f624983637",
             "name": "TK Attribution (TK A)",
             "label_type": "attribution",
             "language_tag": "en",
