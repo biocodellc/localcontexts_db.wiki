@@ -92,7 +92,7 @@ A Project with a TK Notice will look like this: <br>
     "project_privacy": "Public",
     "date_added": "2021-10-22T18:15:41.507481Z",
     "date_modified": "2021-10-22T18:15:41.507513Z",
-    "created": [
+    "created_by": [
         {
             "institution": {
                 "id": 5,
@@ -128,7 +128,7 @@ Example of Project with multiple Notices:
     "project_privacy": "Public",
     "date_added": "2022-07-19T22:33:05.973140Z",
     "date_modified": "2022-07-19T22:33:05.973166Z",
-    "created": [
+    "created_by": [
         {
             "institution": {
                 "id": 1,
