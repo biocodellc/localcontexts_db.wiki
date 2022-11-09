@@ -66,7 +66,7 @@ Project list can be filtered by `unique_id`, `providers_id` or `title` with the 
 This will return all the relevant projects.
 
 ### About Project IDs
-When you create a Project in the Local Contexts Hub, it will automatically be assigned a randomly generated 36 alphanumeric UUID  to the `unique_id` field in the following format: `8-4-4-4-12`, where each of the numbers represent the number of randomized alphanumerics (hyphens are constant) with all letters always being lowercase.
+When a Project is created in the Local Contexts Hub, it will automatically be assigned a randomly generated 36 alphanumeric UUID  to the `unique_id` field in the following format: `8-4-4-4-12`, where each of the numbers represent the number of randomized alphanumerics (hyphens are constant) with all letters always being lowercase.
 Here are some examples of what this id would look like:<br>
 ```
 2303177e-ff5c-11eb-9a03-0242ac130003
@@ -75,7 +75,7 @@ d03cce00-9e36-4ad1-98bc-1abaf1e0e983
 ```
 
 ### Project Detail (Notices and Labels)
-Use the `unique_id` to see the project detail: <br>
+Project detail can be accessed with the `unique_id`:<br>
 
 ```
 /projects/<PROJECT_UNIQUE_ID>/
@@ -171,7 +171,7 @@ Example of Project with multiple Notices:
 
 ```
 
-Once Labels have been applied they replace the Notice so the response will look like this.<br>
+Once Labels have been applied they replace the Notice(s) so the updated response will look like this.<br>
 This is an example response that returns a TK and a BC Label:<br>
 
 
@@ -212,10 +212,18 @@ This is an example response that returns a TK and a BC Label:<br>
 
 ```
 <br>
-The response includes default text for each Notice and Label, an image URL, and who created the Label (`community`)
+The response includes default text for each Notice and Label, an image URL, and which community created the Label.
+
+### Get multiple Projects by `unique_id`
+Multiple Projects can be queried at a time, separated by commas. There is no limit to how many Projects can be queried at once.<br>
+```
+/projects/multi/<PROJECT1_UNIQUE_ID>,<PROJECT2_UNIQUE_ID>,<PROJECT3_UNIQUE_ID>
+```
+
+The response will include Project detail view grouped by `notices_only`, `labels_only` or `no_labels_or_notices`.
 
 ### Projects by Researcher or Institution ID
-Institution or researcher IDs can be found in Project Detail response JSON in Notice information (`placed_by_researcher`, `placed_by_institution`) or by going to your institution or researcher dashboard and looking at the URL. The url will have a number at the end, this is the institution ID that will be used for this call: <br>
+Institution or researcher IDs can be found in the settings of the account dashboard, this is the institution ID that will be used for this call: <br>
 ```
 /projects/institutions/<INSTITUTION_ID>
 ```
@@ -226,7 +234,7 @@ Institution or researcher IDs can be found in Project Detail response JSON in No
 ```
 
 ### Projects by User ID
-Projects can also be fetched by user ID. This will fetch a list of public or discoverable projects by a particular LC Hub user's id. 
+Projects can also be fetched by user ID. This will fetch a list of public or discoverable projects by a particular LC Hub user's ID. 
 **User ID can be found in Profile --> Edit Profile**
 
 ```
