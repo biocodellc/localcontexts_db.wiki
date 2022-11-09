@@ -18,7 +18,7 @@ https://anth-ja77-lc-dev-42d5.uc.r.appspot.com/api/v1/
 <br>
 
 ### List of Projects
-This call will return a project's title, providers_id, project_privacy, date_added and date_modified as well as the unique_id, which will be used to fetch the detailed view of a project.<br>
+This call will return a project's `title`, `providers_id`, `project_privacy`, `date_added` and `date_modified` as well as the `unique_id`, which will be used to fetch the detailed view of a project.<br>
 To get a list of all public and discoverable projects: <br>
 ```
 /projects/
