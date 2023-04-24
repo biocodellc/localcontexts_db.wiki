@@ -112,7 +112,9 @@ A Project with a TK Notice will look like this: <br>
             "created": "2022-07-19T22:33:06.316937Z",
             "updated": "2022-07-19T22:33:06.370628Z"
         }
-    ]
+    ],
+    "sub_projects": [],
+    "related_projects": []
 }
 
 ```
@@ -167,6 +169,8 @@ Example of Project with multiple Notices:
             "updated": "2022-07-19T22:33:06.370628Z"
         }
     ],
+    "sub_projects": [],
+    "related_projects": []
 }
 
 ```
@@ -207,12 +211,27 @@ This is an example response that returns a TK and a BC Label:<br>
             "created": "2021-07-07T18:42:44.789165Z",
             "updated": "2021-07-08T20:44:59.150527Z"
         },
-    ]
+    ],
+    "sub_projects": [],
+    "related_projects": [],
 }
 
 ```
 <br>
 The response includes default text for each Notice and Label, an image URL, and which community created the Label.
+
+### Sub and Related Projects
+Some Projects might have related or sub Projects, which will be displayed as Project `unique_id` arrays in the Project Detail calls:
+```
+    "sub_projects": [
+        "cfa99b34-1e9c-4113-ae28-53897e3d932a",
+        "90f6f1bf-f3ad-460e-a7f1-78ab6eaaf5f5"
+    ],
+    "related_projects": [
+        "dfa99b34-1e6c-4153-aw28-53567e3d932a",
+        "73f6f1bf-f3ad-460e-a7f1-78kb6baaf5f5"
+    ],
+```
 
 ### Get multiple Projects by `unique_id`
 Multiple Projects can be queried at a time, separated by commas. There is no limit to how many Projects can be queried at once.<br>
@@ -231,6 +250,11 @@ Institution or researcher IDs can be found in the settings of the account dashbo
 
 ```
 /projects/researchers/<RESEARCHER_ID>
+```
+
+### Projects by Institution ID and Provider's ID
+```
+/projects/institutions/<INSTITUTION_ID>/<PROJECT_PROVIDERS_ID>
 ```
 
 ### Projects by User ID
@@ -277,7 +301,7 @@ Response:
     "default_text": "Our institution is committed to the development of new modes of collaboration, engagement, and partnership with Indigenous peoples for the care and stewardship of past and future heritage collections.",
     "img_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-open-to-collaborate.png",
     "svg_url": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/labels/notices/ci-open-to-collaborate.svg",
-    "usage_guide_ci_notices": "https://storage.googleapis.com/anth-ja77-local-contexts-8985.appspot.com/guides/LC-Institution-Notices-Usage-Guide_2021-11-16.pdf"
+    "usage_guides": "https://localcontexts.org/support/downloadable-resources/"
 }
 
 ```
