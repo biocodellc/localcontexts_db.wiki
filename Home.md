@@ -1,6 +1,3 @@
-## Welcome to the Local Contexts Hub Wiki
+## LOCAL CONTEXTS HUB API DOCS ARE MOVING.
 
-### About Local Contexts Hub
-The Local Contexts Hub is a portal that will allow indigenous communities to adapt the TK and BC Labels to contextual needs and to be shared and implemented nationally and internationally.The Hub also allows researchers and institutions to generate Notices.
-
-For more info, visit [Local Contexts](https://localcontexts.org/).
+Please go [here](https://github.com/localcontexts/localcontextshub/wiki/API-Documentation) to read the API Documentation
